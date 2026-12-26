@@ -1,0 +1,21 @@
+project:
+  name: Transcription Trainer
+  version: "1.0"
+  phase: "01"
+paths:
+  audio: data/audio
+  human_corrected: data/human_corrected
+  full_verbatim: data/full_verbatim
+  ai_cleaned: data/ai_cleaned
+  database: database
+  prompts: prompts
+  datasets: datasets
+  reports: reports
+  logs: logs
+
+release:
+  stage: 10
+  version: "1.0"
+  loopback_port: 8520
+  catalog_schema: 5
+  automatic_production_publish: false
